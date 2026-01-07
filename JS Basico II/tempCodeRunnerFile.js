@@ -1,0 +1,1 @@
+ior de idade") : console.log("Menor de idade");
